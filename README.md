@@ -68,6 +68,7 @@ MongoDB stores task information, including task titles, priorities, statuses, an
 
 ## Project Structure
 
+```text
 TaskFlow/
 │
 ├── client/
@@ -89,15 +90,27 @@ TaskFlow/
 │       │
 │       ├── App.jsx
 │       ├── App.css
-│       └── index.css
+│       ├── index.css
 │       └── main.jsx
 │
 ├── server/
 │   ├── models/
 │   │   └── Task.js
+│   │
 │   ├── routes/
 │   │   └── taskRoutes.js
+│   │
 │   └── server.js
+│
+├── CodeZero-Evidence/
+│   ├── CODEZERO-DOCUMENTATION.md
+│   └── screenshot-1.png ... screenshot-7.png
+│
+├── screenshots/
+│   ├── Dashboard.png
+│   ├── MyTasks.png
+│   ├── Calendar.png
+│   └── DailyFocus.png
 │
 ├── .gitignore
 ├── package.json
